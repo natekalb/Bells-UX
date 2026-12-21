@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Starseed Cafe</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link href="styles.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark main-nav">
+      <div class="container">
+        <a class="navbar-brand" href="/">
+          <img
+            src="/assets/logo.webp"
+            style="width: 50px"
+            class="d-inline-block align-text-middle"
+          />
+          Starseed Cafe</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapsibleNavbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="collapsibleNavbar">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="/#experience">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="menu.html">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#reserve">Reserve</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="faq.html">FAQ</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div id="wrapper">
+      <!-- Carousel -->
+      <div
+        id="frontpage-carousel"
+        class="carousel slide"
+        data-bs-ride="carousel"
+      >
+   <main>
+<!-- FAQ -->
+<section id="faq" class="py-5">
+    <div class="container">
+      <h2 class="mb-4">Before you plant yourself</h2>
+
+      <h3>Where exactly is Starseed Cafe?</h3>
+      <p>It is a private home balcony in Singapore, so the exact address is shared only after
+        your reservation is confirmed. That keeps the home private and the visit relaxed.</p>
+
+      <h3 class="mt-4">How many people can come?</h3>
+      <p>The balcony is best for two on the crescent loveseat, and seats up to four with the
+        velvet chairs. For a bigger group, preorder pickup is the cosy option.</p>
+
+      <h3 class="mt-4">Do I have to drink alcohol?</h3>
+      <p>Not at all. Coffee, matcha, mocktails and desserts are the main menu. Cocktails are a
+        small 18+ selection, and signatures like the Moonrise Yuzu Spritz come in a zero-proof
+        version too.</p>
+
+      <h3 class="mt-4">What if something is sold out?</h3>
+      <p>Sold-out items are marked on the menu above — tonight that is the Starlight Basque
+        Cheesecake. Mention a favourite in your reservation notes and it can be set aside
+        when available.</p>
+
+      <h3 class="mt-4">What time should we arrive?</h3>
+      <p>Starseed opens 7–11pm. A 7pm arrival catches the last of the sunset, then the galaxy
+        wall and neon take over as it gets dark.</p>
+    </div>
+  </section>
+    <section id="reserve" class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-12 col-lg-5">
+            <h2 class="mb-3">Book the balcony, or grab &amp; go</h2>
+            <p>Choose <strong>balcony seats</strong> for the full sunset-to-starlight sitting
+              (best for two, up to four), or <strong>preorder pickup</strong> and collect at the door.</p>
+            <p>Open <strong>7–11pm</strong>. For privacy, the exact address is sent only after your
+              reservation is confirmed — never posted publicly.</p>
+          </div>
+
+          <div class="col-12 col-lg-7">
+            <!-- Reservation Form -->
+            <form class="form-box" action="https://formsubmit.co/1f5f71e4b9767ed696903729453f3d9a" method="POST" />
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label class="form-label" for="guest-name">Your name</label>
+                  <input class="form-control" id="guest-name" type="text"
+                         autocomplete="name" placeholder="e.g. Alex" required name="name">
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label" for="visit-type">Visit type</label>
+                  <select class="form-select" id="visit-type" name="visit-type">
+                    <option>Balcony seats</option>
+                    <option>Preorder pickup</option>
+                  </select>
+                </div>
+                <div class="col-6 col-md-4">
+                  <label class="form-label" for="visit-date">Date</label>
+                  <input class="form-control" id="visit-date" type="date" required name="date">
+                </div>
+                <div class="col-6 col-md-4">
+                  <label class="form-label" for="visit-time">Time</label>
+                  <select class="form-select" id="visit-time" name="time">
+                    <option>7:00pm</option>
+                    <option>7:30pm</option>
+                    <option>8:00pm</option>
+                    <option>8:30pm</option>
+                    <option>9:00pm</option>
+                    <option>9:30pm</option>
+                    <option>10:00pm</option>
+                  </select>
+                </div>
+                <div class="col-12 col-md-4">
+                  <label class="form-label" for="guest-count">Guests</label>
+                  <select class="form-select" id="guest-count" name="guest-count">
+                    <option>1 guest</option>
+                    <option selected>2 guests (best)</option>
+                    <option>3 guests</option>
+                    <option>4 guests (max)</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="first-drink">First drink</label>
+                  <select class="form-select" id="first-drink" name="drink">
+                    <option>Lunar Latte — $7.50</option>
+                    <option>Nebula Matcha — $8.50</option>
+                    <option>Galaxy Yuzu Soda — $6.50</option>
+                    <option>Moon Milk — $6</option>
+                    <option>Moonrise Yuzu Spritz (zero-proof) — $9</option>
+                    <option>Moonrise Yuzu Spritz (18+) — $15</option>
+                    <option>Lunar Eclipse (18+) — $16</option>
+                    <option>Nebula Gin Fizz (18+) — $17</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="visit-notes">Notes</label>
+                  <textarea class="form-control" id="visit-notes" rows="3"
+                            placeholder="Occasion, allergies, photo requests…" name="notes"></textarea>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="age-confirm" name="age-confirm">
+                    <label class="form-check-label" for="age-confirm">
+                      I confirm everyone ordering cocktails is <strong>18 or older</strong>
+                      (not needed for café and zero-proof drinks).
+                    </label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary btn-lg">Submit reservation</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+      <footer class="text-center mt-2">
+        <div class="col-12">
+          <p>Starseed Cafe (c) 2026-2027</p>
+        </div>
+      </footer>
+    </main>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Starseed Cafe</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link href="styles.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark main-nav">
+      <div class="container">
+        <a class="navbar-brand" href="/">
+          <img
+            src="/assets/logo.webp"
+            style="width: 50px"
+            class="d-inline-block align-text-middle"
+          />
+          Starseed Cafe</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapsibleNavbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="collapsibleNavbar">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="menu.html">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#reserve">Reserve</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="faq.html">FAQ</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div id="wrapper">
+      <!-- Carousel -->
+      <div
+        id="frontpage-carousel"
+        class="carousel slide"
+        data-bs-ride="carousel"
+      >
+        <!-- Indicators/dots -->
+        <section id="hero">
+          <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+
+        <!-- The slideshow/carousel -->
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="assets/balcony.webp" alt="Balcony" class="d-block w-100">
+          </div>
+          <div class="carousel-item">
+            <img src="assets/carousel-2-drinks.webp" alt="Drinks" class="d-block w-100">
+          </div>
+          <div class="carousel-item">
+            <img src="assets/carousel-3-sunset.webp"  alt="Sunset" class="d-block w-100">
+          </div>
+        </div>
+
+       <!-- call to action -->
+        <div class="hero-box">
+          <p class="mb-1">A BALCONY HOME CAFÉ · SINGAPORE</p>
+          <h1>Starseed Cafe</h1>
+          <p class="tagline">Plant yourself under the stars.</p>
+          <p>A tiny moon café on a private balcony: galaxy projection, fairy lights and a sunset
+            that melts into neon night. Coffee, mocktails and desserts lead the menu, with a small
+            18+ cocktail selection.</p>
+          <p><strong>Tonight:</strong> open 7–11pm · best for two, seats up to four ·
+            Starlight Basque Cheesecake is sold out tonight.</p>
+          <div class="hero-buttons">
+            <a href="#reserve" class="btn btn-light btn-lg">Reserve balcony seats</a>
+            <a href="menu.html" class="btn btn-outline-light btn-lg">See the menu</a>
+          </div>
+        </div>
+      
+        <!-- Left and right controls/icons -->
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#frontpage-carousel"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#frontpage-carousel"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </section>
+
+   <main>
+      <section id="experience" class="py-5">
+      <div class="container">
+        <h2 class="mb-3">A private balcony, without the guesswork</h2>
+        <p>Starseed is made for <strong>young adults, couples, students and night owls</strong> who want a
+          cosy, photogenic night spot that is not a crowded bar.</p>
+        <p>Because it is a home balcony, guests reasonably ask: <em>Is it open tonight? What is on the menu,
+          and what has sold out? Are seats still available? How do I reserve or preorder pickup?
+          And how do I visit without the address being public?</em></p>
+        <p class="mb-5">This page answers all of that in one place — tonight&rsquo;s status, the full menu with
+          sold-out items marked, seat guidance, a reservation form, and visit details shared privately
+          only after your booking is confirmed.</p>
+
+        <!-- Bootstrap grid: row and columns -->
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <div class="feature-box box-one">
+              <h3>Sunset ritual</h3>
+              <p>Arrive for golden hour over the trees, then watch the balcony turn into neon night
+                mode as the sky darkens. Open 7–11pm.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="feature-box box-two">
+              <h3>Galaxy wall</h3>
+              <p>The projector paints a nebula, crescent moon and constellations beside the
+                seed-and-moon neon sign.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="feature-box box-three">
+              <h3>Moon lounge</h3>
+              <p>Sink into the cream crescent loveseat, or take a velvet chair at the marble table.
+                Best for two, cosy for up to four. Quiet and private, with the exact address
+                shared after confirmation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="reserve" class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-12 col-lg-5">
+            <h2 class="mb-3">Book the balcony, or grab &amp; go</h2>
+            <p>Choose <strong>balcony seats</strong> for the full sunset-to-starlight sitting
+              (best for two, up to four), or <strong>preorder pickup</strong> and collect at the door.</p>
+            <p>Open <strong>7–11pm</strong>. For privacy, the exact address is sent only after your
+              reservation is confirmed — never posted publicly.</p>
+          </div>
+
+          <div class="col-12 col-lg-7">
+            <!-- Reservation Form -->
+            <form class="form-box" action="https://formsubmit.co/1f5f71e4b9767ed696903729453f3d9a" method="POST" />
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label class="form-label" for="guest-name">Your name</label>
+                  <input class="form-control" id="guest-name" type="text"
+                         autocomplete="name" placeholder="e.g. Alex" required name="name">
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label" for="visit-type">Visit type</label>
+                  <select class="form-select" id="visit-type" name="visit-type">
+                    <option>Balcony seats</option>
+                    <option>Preorder pickup</option>
+                  </select>
+                </div>
+                <div class="col-6 col-md-4">
+                  <label class="form-label" for="visit-date">Date</label>
+                  <input class="form-control" id="visit-date" type="date" required name="date">
+                </div>
+                <div class="col-6 col-md-4">
+                  <label class="form-label" for="visit-time">Time</label>
+                  <select class="form-select" id="visit-time" name="time">
+                    <option>7:00pm</option>
+                    <option>7:30pm</option>
+                    <option>8:00pm</option>
+                    <option>8:30pm</option>
+                    <option>9:00pm</option>
+                    <option>9:30pm</option>
+                    <option>10:00pm</option>
+                  </select>
+                </div>
+                <div class="col-12 col-md-4">
+                  <label class="form-label" for="guest-count">Guests</label>
+                  <select class="form-select" id="guest-count" name="guest-count">
+                    <option>1 guest</option>
+                    <option selected>2 guests (best)</option>
+                    <option>3 guests</option>
+                    <option>4 guests (max)</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="first-drink">First drink</label>
+                  <select class="form-select" id="first-drink" name="drink">
+                    <option>Lunar Latte — $7.50</option>
+                    <option>Nebula Matcha — $8.50</option>
+                    <option>Galaxy Yuzu Soda — $6.50</option>
+                    <option>Moon Milk — $6</option>
+                    <option>Moonrise Yuzu Spritz (zero-proof) — $9</option>
+                    <option>Moonrise Yuzu Spritz (18+) — $15</option>
+                    <option>Lunar Eclipse (18+) — $16</option>
+                    <option>Nebula Gin Fizz (18+) — $17</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="visit-notes">Notes</label>
+                  <textarea class="form-control" id="visit-notes" rows="3"
+                            placeholder="Occasion, allergies, photo requests…" name="notes"></textarea>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="age-confirm" name="age-confirm">
+                    <label class="form-check-label" for="age-confirm">
+                      I confirm everyone ordering cocktails is <strong>18 or older</strong>
+                      (not needed for café and zero-proof drinks).
+                    </label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary btn-lg">Submit reservation</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+    </div>
+      <footer class="text-center mt-2">
+        <div class="col-12">
+          <p>Starseed Cafe (c) 2026-2027</p>
+        </div>
+      </footer>
+    </main>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

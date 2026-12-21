@@ -1,0 +1,92 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #332a6b;
+  color: #ffffff;
+}
+.main-nav {
+  background-color: #241d52;
+}
+.logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+#hero {
+  position: relative;
+}
+#hero img {
+  height: 620px;
+  object-fit: cover;
+}
+
+.hero-box {
+  position: absolute;
+  top: 60px;
+  left: 110px;
+  width: 480px;
+  padding: 30px;
+  border-radius: 16px;
+  background-color: rgba(36, 29, 82, 0.88);
+}
+
+.hero-box h1 {
+  font-family: Georgia, serif;
+  font-size: 56px;
+  margin-bottom: 5px;
+}
+
+.tagline {
+  color: #ffb7d5;
+  font-size: 22px;
+  font-style: italic;
+}
+.hero-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+.feature-box {
+  height: 100%;
+  padding: 28px;
+  border-radius: 16px;
+}
+.box-one {
+  background-color: #5b4b9e;
+}
+.box-two {
+  background-color: #8a3d7a;
+}
+.box-three {
+  background-color: #2f5f8f;
+}
+
+#faq {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("assets/carousel-3-sunset.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+  .carousel-img {
+    height: 320px;
+  }
+  .hero-box {
+    position: static;
+    width: auto;
+    margin: 16px;
+    padding: 20px;
+  }
+  .hero-box h1 {
+    font-size: 36px;
+  }
+  .hero-buttons {
+    flex-direction: column;
+  }
+  .form-box {
+    padding: 20px;
+  }
+}
